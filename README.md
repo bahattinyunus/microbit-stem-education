@@ -1,8 +1,5 @@
 # micro\:bit Eğitim Projeleri — README
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 > Bu repo, micro\:bit ile yapılabilecek eğitim amaçlı projeleri, örnek kodları, bağlantı talimatlarını ve öğretici notları içerir. Hem yeni başlayanlar hem orta seviyedekiler için hazırlanmış, sınıfta veya bireysel öğrenmede kullanılabilir bir kaynak.
 
 ---
